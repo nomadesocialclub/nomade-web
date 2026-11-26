@@ -56,6 +56,23 @@
 #partners .business-proof {margin-top:44px;padding-top:30px;border-top:1px solid var(--line);}
 #partners .business-proof h3 {font-size:22px;margin:0 0 20px;}
 
+
+    /* Fondo cálido del calendario y tarjetas compactas. */
+    #diario { position:relative; isolation:isolate; overflow:hidden; background:#302218; }
+    #diario::before { content:""; position:absolute; inset:-8px; z-index:-2; pointer-events:none; background:url("assets/empresas-collados-fondo.jpg") center 65% / cover no-repeat; filter:blur(2px); }
+    #diario::after { content:""; position:absolute; inset:0; z-index:-1; pointer-events:none; background:linear-gradient(100deg,rgba(33,21,15,.87),rgba(65,38,20,.65)),linear-gradient(0deg,rgba(33,21,15,.35),transparent); }
+    #diario .section-text { color:var(--cream); }
+    .cromo { padding:18px; }
+    .cromo h2 { font-size:clamp(25px,4vw,34px); margin-top:0; }
+    .cromo .event-meta { margin-top:8px; line-height:1.35; }
+    .cromo .detail-rows { margin-top:10px; }
+    .cromo .detail-row { padding:6px 0; }
+    .cromo-body { margin:0; }
+    .cromo .hero-actions { padding-top:10px; }
+    .cromo .countdown { gap:8px; margin:10px 0; }
+    .cromo .cd-box { padding:8px 6px; min-width:54px; }
+    .cromo .event-logos { gap:8px; margin:6px 0 10px; }
+    .cromo .event-logos > span { height:46px; padding:7px; }
 </style>
   <link rel="icon" href="assets/favicon/favicon.ico" />
   <link rel="icon" type="image/svg+xml" href="assets/favicon/favicon.svg" />
@@ -226,6 +243,41 @@
             }
           ],
           "nota": "Ven con tu gente o ven por tu cuenta: aquí el plan es encontrarnos. 🧡"
+        },
+        {
+          "estado": "abierta",
+          "formUrl": "https://kibiapp.com/app/activity-detail/gug1",
+          "fechaTitulo": "DOMINGO 20.12",
+          "fechaISO": "2026-12-20T09:00:00+01:00",
+          "meta": "NOMADE × MOOD — THE HYBRID CLUB<br>RUN. TRAIN. EAT. CONNECT.",
+          "logos": [{"nombre": "MOOD", "src": "assets/logos/mood.png"}, {"nombre": "RUMM", "src": "assets/logos/rumm.svg"}, {"nombre": "Salubell", "src": "assets/logos/salubell.svg"}, {"nombre": "Drink Lares", "src": "assets/logos/Lares-Logo.svg"}, {"nombre": "City Poke", "src": "assets/logos/citypoke.svg"}],
+          "detalles": [
+            [
+              "Hora",
+              "09:00–12:30"
+            ],
+            [
+              "Lugar",
+              "<a href=\"https://maps.app.goo.gl/SB634herKUxxsc788?g_st=iw\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit;text-decoration:underline\">MOOD</a>"
+            ],
+            [
+              "Plazas",
+              "60"
+            ],
+            [
+              "Recorrido",
+              "SOCIAL RUN 5K"
+            ],
+            [
+              "Incluye",
+              "Hybrid training + 5K running + Core session · Brunch saludable · Retos, sorteos."
+            ],
+            [
+              "Dress code",
+              "Black"
+            ]
+          ],
+          "nota": "Una mañana para salir de tu rutina, ponerte a prueba y conocer gente nueva.<br><br>¿Vienes solo? Precisamente de eso va esto: de compartir y conectar a través del movimiento.<br><br>See you there!"
         }
       ],
       running: [
@@ -352,6 +404,41 @@
             }
           ],
           "nota": "Se puede hacer corriendo o andando, cada una a su ritmo 🧡"
+        },
+        {
+          "estado": "abierta",
+          "fechaTitulo": "SÁBADO 19.12",
+          "fechaISO": "2026-12-19T10:00:00+01:00",
+          "meta": "Mañana deportiva y solidaria<br>Running 5K + desayuno",
+          "formUrl": "https://site.fourvenues.com/es/180-training-club/events/manana-deportiva-y-solidaria-19-12-2026-W7K7?cartel=solidaria2026",
+          "detalles": [
+            [
+              "Hora",
+              "10:00–12:30"
+            ],
+            [
+              "Lugar",
+              "<a href=\"https://www.google.com/maps/search/?api=1&amp;query=38.0058585%2C-1.1338548\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit;text-decoration:underline\">Jardín Futbolista Jesús Rosagro</a><i class=\"event-address-line\">· Diseminado Carril Robles, 5, Santiago y Zaraíche, Murcia</i>",
+              "location-two-lines"
+            ],
+            [
+              "Entrada",
+              "10€ · a beneficio de la Asociación Española Contra el Cáncer"
+            ],
+            [
+              "Recorrido",
+              "5K"
+            ],
+            [
+              "Incluye",
+              "Running con Nómade Social Club, She Runs Club, 30 Run Club y The Ginger Club + desayuno"
+            ],
+            [
+              "Dress code",
+              "Libre"
+            ]
+          ],
+          "nota": "También habrá Hybrid, Pilates, Zumba y Reto 70/30 · Una vuelta más. Las actividades son simultáneas: elige solo una al inscribirte. Los niños entran gratis; indica cuántos vienen contigo para preparar la actividad infantil."
         }
       ],
       pilates: [
@@ -725,9 +812,33 @@
           "texto": "Reserva tu plaza",
           "url": "https://kibiapp.com/app/activity-detail/ren8"
         }
+      },
+      {
+        "fecha": "19.12",
+        "titulo": "Mañana deportiva y solidaria",
+        "lugar": "<a href=\"https://www.google.com/maps/search/?api=1&amp;query=38.0058585%2C-1.1338548\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit;text-decoration:underline\">Jardín Futbolista Jesús Rosagro</a> · Santiago y Zaraíche, Murcia",
+        "lugarCorto": "<a href=\"https://www.google.com/maps/search/?api=1&amp;query=38.0058585%2C-1.1338548\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit;text-decoration:underline\">Jardín Futbolista Jesús Rosagro</a>",
+        "resumen": "10:00–12:30 · Running 5K + desayuno · 10€.<br>A beneficio de la Asociación Española Contra el Cáncer.",
+        "fotos": "",
+        "rutaStrava": "",
+        "sorteos": [],
+        "cta": {
+          "texto": "Reserva tu plaza",
+          "url": "https://site.fourvenues.com/es/180-training-club/events/manana-deportiva-y-solidaria-19-12-2026-W7K7?cartel=solidaria2026"
+        }
+      },
+      {
+        "fecha": "20.12",
+        "titulo": "NOMADE × MOOD — THE HYBRID CLUB",
+        "resumen": "09:00–12:30 · Social Run 5K + Hybrid Training + Core Session.<br>Incluye brunch saludable, retos y sorteos. 60 plazas.",
+        "fotos": "",
+        "rutaStrava": "",
+        "sorteos": [],
+        "cta": {"texto": "Reserva tu plaza", "url": "https://kibiapp.com/app/activity-detail/gug1"},
+        "lugar": "<a href=\"https://maps.app.goo.gl/SB634herKUxxsc788?g_st=iw\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit;text-decoration:underline\">MOOD</a>"
       }
     ],
-    proximos: ["03.10", "10.10", "25.10", "30.10", "08.11", "14.11"]   // días con glow "Próximo 🧡"
+    proximos: ["03.10", "10.10", "25.10", "30.10", "08.11", "14.11", "19.12", "20.12"]   // días con glow "Próximo 🧡"
   };
   </script>
   <style>
@@ -1096,7 +1207,10 @@
       box-shadow: 0 40px 100px rgba(0,0,0,.35);
     }
     .event-photo { position: relative; z-index: 1; }
-    .event-copy { padding: clamp(22px, 4vw, 44px); display: flex; flex-direction: column; justify-content: space-between; background: url("assets/event-nightrun-bg.webp") center/cover; }
+    .event-copy { padding: clamp(22px, 4vw, 44px); display: flex; flex-direction: column; justify-content: space-between; background: var(--ink); position:relative; isolation:isolate; backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px); }
+    .event-copy .ev-count { color:rgba(255,244,223,.65); }
+    .event-copy > * { position:relative; z-index:1; }
+    @media (hover:hover) and (pointer:fine) { .event-copy:hover::before { opacity:1; } }
     /* Cartel del próximo evento: respaldado, tapado con blur + mensaje */
     .event-copy--blurred { position: relative; }
     .event-copy--blurred > *:not(.event-copy-overlay) { filter: blur(7px); pointer-events: none; user-select: none; opacity: .55; }
@@ -1401,6 +1515,7 @@
     .event-logos > span { display:flex; align-items:center; justify-content:center; width:100%; height:54px; padding:10px; box-sizing:border-box; background:rgba(255,244,223,.92); border-radius:11px; }
     .event-logos > span:only-child { grid-column:1 / -1; justify-self:center; width:110px; max-width:100%; }
     .event-logos > span:last-child:nth-child(3) { grid-column:1 / -1; justify-self:center; width:110px; max-width:100%; }
+    .event-logos img[src="assets/logos/mood.png"] { filter:brightness(0); }
     .event-logos img { display:block; max-width:100%; max-height:32px; width:auto; height:auto; object-fit:contain; }
     .event-logos img[src="assets/logos/vitaminwell.webp"] { width:90px; height:36px; max-height:36px; object-fit:cover; object-position:center; }
     .brand-logo { height: 32px; width: auto; display: block; }
@@ -1485,6 +1600,7 @@ html { scroll-behavior: smooth; }
 }
 
 </style>
+<link rel="stylesheet" href="assets/breathing.css">
 </head>
 <body>
   <div class="grain" aria-hidden="true"></div>
@@ -1706,6 +1822,18 @@ html { scroll-behavior: smooth; }
       </div>
     </section>
 
+    <section id="respira" class="section" aria-labelledby="breath-title">
+      <div class="container">
+        <div class="section-kicker">Una pausa para ti</div>
+        <h2 class="section-title" id="breath-title">Respira con Nomade.</h2>
+        <p class="section-text">Sigue la luz y encuentra tu ritmo.</p>
+        <div class="breath-stage">
+          <div class="breath-orb" aria-hidden="true"></div>
+          <div class="breath-guide"><strong data-breath-phase>Inhala</strong><span data-breath-seconds aria-hidden="true">4 s</span></div>
+        </div>
+      </div>
+    </section>
+
     <section class="final">
       <div class="container">
         <div class="eyebrow" style="margin: 0 auto 20px;"><span class="dot"></span> Come as you are</div>
@@ -1837,7 +1965,10 @@ html { scroll-behavior: smooth; }
       /* 🔑 19 ago · qué tarjeta se enseña primero en una baraja: la que está ABIERTA.
          Antes era siempre la [0] y, al cerrarse un evento, la baraja abría por una
          tarjeta con "inscripción cerrada" aunque hubiera otra abierta detrás. */
-      function primeraUtil(list) {
+      function primeraUtil(list, categoria) {
+        const fechaInicial = { base: '20.12', running: '19.12' }[categoria];
+        const preferida = (list || []).findIndex(c => fechaInicial && (c.fechaTitulo || '').includes(fechaInicial));
+        if (preferida >= 0) return preferida;
         if (!list || !list.length) return 0;
         let i = list.findIndex(c => c.estado === 'abierta');
         if (i < 0) i = list.findIndex(c => c.estado === 'proximamente');
@@ -1915,6 +2046,7 @@ html { scroll-behavior: smooth; }
         idx = Math.max(0, Math.min(idx, list.length - 1));
         const c = list[idx];
         card.innerHTML = contentHTML(c);
+        equalize();
         if ((c.estado === 'abierta' || c.estado === 'proximamente') && c.fechaISO) startCountdown(c.fechaISO);
         const many = list.length > 1;
         stage.classList.toggle('has-deck', many);
@@ -1923,24 +2055,13 @@ html { scroll-behavior: smooth; }
         if (count) { count.hidden = !many; count.textContent = (idx + 1) + ' / ' + list.length; }
       }
 
-      /* tamaño fijo: mide TODAS las tarjetas de TODAS las barajas y fija la
-         altura del cromo a la mayor, así nada salta al navegar ni al cambiar
-         de pestaña. Se recalcula al cargar las fuentes y al redimensionar. */
+      /* Ajusta la altura a la tarjeta visible, sin huecos por otros eventos. */
       function equalize() {
-        const w = card.getBoundingClientRect().width;
-        if (!w) return;
-        const meas = document.createElement('div');
-        meas.style.cssText = 'position:absolute; left:-9999px; top:0; width:' + w + 'px; visibility:hidden; pointer-events:none;';
-        document.body.appendChild(meas);
-        let max = 0;
-        Object.keys(T).forEach(k => (T[k] || []).forEach(c => {
-          meas.innerHTML = contentHTML(c);
-          const el = meas.firstChild;
-          el.style.minHeight = '0';
-          max = Math.max(max, el.offsetHeight);
-        }));
-        document.body.removeChild(meas);
-        if (max) stage.style.setProperty('--cromo-h', Math.ceil(max) + 'px');
+        const el = card.firstElementChild;
+        if (!el) return;
+        el.style.minHeight = '0';
+        stage.style.setProperty('--cromo-h', Math.ceil(el.offsetHeight) + 'px');
+        el.style.minHeight = '';
       }
 
       function swapTo(nIdx, nTipo, dir) {
@@ -1964,7 +2085,7 @@ html { scroll-behavior: smooth; }
       document.querySelectorAll('.ev-tab').forEach(t => t.addEventListener('click', () => {
         if (t.dataset.tipo === tipo) return;
         document.querySelectorAll('.ev-tab').forEach(o => { const on = o === t; o.classList.toggle('is-active', on); o.setAttribute('aria-selected', on ? 'true' : 'false'); });
-        swapTo(primeraUtil(T[t.dataset.tipo]), t.dataset.tipo, 1);
+        swapTo(primeraUtil(T[t.dataset.tipo], t.dataset.tipo), t.dataset.tipo, 1);
       }));
       /* 🔗 19 ago · API del carrusel para que el calendario y el hero puedan
          abrir una tarjeta concreta. Antes el calendario solo sabía cambiar de
@@ -2050,7 +2171,7 @@ html { scroll-behavior: smooth; }
         });
       }
 
-      idx = primeraUtil(T[tipo]);
+      idx = primeraUtil(T[tipo], tipo);
 
       mount();
       if (document.fonts && document.fonts.ready) { document.fonts.ready.then(equalize); } else { setTimeout(equalize, 300); }
@@ -2155,11 +2276,12 @@ html { scroll-behavior: smooth; }
 
     const calWrap = $('cal-wrap');
     const meses = ['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre'];
-    const YEAR = 2026;
+    const YEAR = 2026; // Año de los eventos históricos sin año explícito.
+    let anioActual = YEAR;
     const pad = n => String(n).padStart(2, '0');
     const mesDe = f => parseInt(f.split('.')[1], 10);
     const eventosPorFecha = {};
-    NOMADE.eventos.forEach(ev => { eventosPorFecha[ev.fecha] = ev; });
+    NOMADE.eventos.forEach(ev => { eventosPorFecha[(ev.anio || YEAR) + ":" + ev.fecha] = ev; });
     const proximosSet = new Set(NOMADE.proximos || []);
     /* 📅 Semanal en el calendario: martes running / jueves pilates.
        Pinta "próximamente" en los martes y jueves FUTUROS de agosto sin evento registrado.
@@ -2171,40 +2293,40 @@ html { scroll-behavior: smooth; }
        es el miércoles 12 por el eclipse. */
     const SIN_SEMANAL = new Set(['11.08']);
     const HOY = new Date(); HOY.setHours(0, 0, 0, 0);
-    let mesActual = 11; // Noviembre: mes inicial solicitado para el calendario.
+    let mesActual = 12; // Diciembre: mes inicial solicitado para el calendario.
 
     function renderCal(mes) {
       calWrap.innerHTML = '';
       const head = document.createElement('div'); head.className = 'cal-head';
       const prev = document.createElement('button'); prev.className = 'cal-nav'; prev.type = 'button'; prev.textContent = '‹'; prev.setAttribute('aria-label', 'Mes anterior');
       const next = document.createElement('button'); next.className = 'cal-nav'; next.type = 'button'; next.textContent = '›'; next.setAttribute('aria-label', 'Mes siguiente');
-      const title = document.createElement('div'); title.className = 'cal-title'; title.textContent = meses[mes - 1] + ' ' + YEAR;
-      prev.addEventListener('click', () => { mesActual = mes <= 1 ? 12 : mes - 1; renderCal(mesActual); });
-      next.addEventListener('click', () => { mesActual = mes >= 12 ? 1 : mes + 1; renderCal(mesActual); });
+      const title = document.createElement('div'); title.className = 'cal-title'; title.textContent = meses[mes - 1] + ' ' + anioActual;
+      prev.addEventListener('click', () => { if (mes === 1) anioActual--; mesActual = mes <= 1 ? 12 : mes - 1; renderCal(mesActual); });
+      next.addEventListener('click', () => { if (mes === 12) anioActual++; mesActual = mes >= 12 ? 1 : mes + 1; renderCal(mesActual); });
       head.append(prev, title, next);
       calWrap.appendChild(head);
 
       const grid = document.createElement('div'); grid.className = 'cal-grid';
       ['L','M','X','J','V','S','D'].forEach(d => { const w = document.createElement('div'); w.className = 'cal-wd'; w.textContent = d; grid.appendChild(w); });
-      const offset = (new Date(YEAR, mes - 1, 1).getDay() + 6) % 7;
-      const dias = new Date(YEAR, mes, 0).getDate();
+      const offset = (new Date(anioActual, mes - 1, 1).getDay() + 6) % 7;
+      const dias = new Date(anioActual, mes, 0).getDate();
       for (let i = 0; i < offset; i++) { const e = document.createElement('div'); e.className = 'cal-cell empty'; grid.appendChild(e); }
       for (let d = 1; d <= dias; d++) {
         const f = pad(d) + '.' + pad(mes);
         const cell = document.createElement('div'); cell.className = 'cal-cell';
         cell.innerHTML = '<span class="cal-daynum">' + d + '</span>';
-        const ev = eventosPorFecha[f];
+        const ev = eventosPorFecha[anioActual + ":" + f];
         if (ev) {
           cell.classList.add('has-ev');
-          if (proximosSet.has(f)) cell.classList.add('next');   /* glow "Próximo 🧡" también con evento registrado */
+          if ((anioActual === YEAR && proximosSet.has(f))) cell.classList.add('next');   /* glow "Próximo 🧡" también con evento registrado */
           cell.innerHTML += '<span class="cal-ev">' + (ev.tituloCalendario || ev.titulo.split('·')[0].trim()) + '</span>';
           cell.addEventListener('click', () => abrir(ev));
-        } else if (proximosSet.has(f)) {
+        } else if ((anioActual === YEAR && proximosSet.has(f))) {
           cell.classList.add('has-ev', 'next');
           cell.innerHTML += '<span class="cal-ev">VOL. 3</span>';
-          cell.addEventListener('click', () => { const ev = eventosPorFecha[f]; if (ev) abrir(ev); else { const b = $('next-back'); if (b) b.classList.add('open'); } });
-        } else if (mes === 8) {
-          const dia = new Date(YEAR, mes - 1, d);
+          cell.addEventListener('click', () => { const ev = eventosPorFecha[anioActual + ":" + f]; if (ev) abrir(ev); else { const b = $('next-back'); if (b) b.classList.add('open'); } });
+        } else if (anioActual === YEAR && mes === 8) {
+          const dia = new Date(anioActual, mes - 1, d);
           const dow = dia.getDay();
           if (dia >= HOY && SEMANAL[dow] && !SIN_SEMANAL.has(f)) {
             cell.classList.add('has-ev', 'soon-week');
@@ -2311,5 +2433,7 @@ document.addEventListener('DOMContentLoaded', function(){
  });
 })();
 </script>
+<script src="assets/cursor-glow.js" defer></script>
+<script src="assets/breathing.js" defer></script>
 </body>
 </html>
